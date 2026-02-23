@@ -1,0 +1,17 @@
+D:\Microsoft Tasks\Contact Manager CLI\bin\Debug\net9.0\Contact Manager CLI.exe
+D:\Microsoft Tasks\Contact Manager CLI\bin\Debug\net9.0\Contact Manager CLI.deps.json
+D:\Microsoft Tasks\Contact Manager CLI\bin\Debug\net9.0\Contact Manager CLI.runtimeconfig.json
+D:\Microsoft Tasks\Contact Manager CLI\bin\Debug\net9.0\Contact Manager CLI.dll
+D:\Microsoft Tasks\Contact Manager CLI\bin\Debug\net9.0\Contact Manager CLI.pdb
+D:\Microsoft Tasks\Contact Manager CLI\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\Microsoft Tasks\Contact Manager CLI\obj\Debug\net9.0\Contact Manager CLI.csproj.AssemblyReference.cache
+D:\Microsoft Tasks\Contact Manager CLI\obj\Debug\net9.0\Contact Manager CLI.GeneratedMSBuildEditorConfig.editorconfig
+D:\Microsoft Tasks\Contact Manager CLI\obj\Debug\net9.0\Contact Manager CLI.AssemblyInfoInputs.cache
+D:\Microsoft Tasks\Contact Manager CLI\obj\Debug\net9.0\Contact Manager CLI.AssemblyInfo.cs
+D:\Microsoft Tasks\Contact Manager CLI\obj\Debug\net9.0\Contact Manager CLI.csproj.CoreCompileInputs.cache
+D:\Microsoft Tasks\Contact Manager CLI\obj\Debug\net9.0\Contact .DE1C92F3.Up2Date
+D:\Microsoft Tasks\Contact Manager CLI\obj\Debug\net9.0\Contact Manager CLI.dll
+D:\Microsoft Tasks\Contact Manager CLI\obj\Debug\net9.0\refint\Contact Manager CLI.dll
+D:\Microsoft Tasks\Contact Manager CLI\obj\Debug\net9.0\Contact Manager CLI.pdb
+D:\Microsoft Tasks\Contact Manager CLI\obj\Debug\net9.0\Contact Manager CLI.genruntimeconfig.cache
+D:\Microsoft Tasks\Contact Manager CLI\obj\Debug\net9.0\ref\Contact Manager CLI.dll
